@@ -1,0 +1,61 @@
+# Ignore Python virtual env and local venv directories
+gemini/
+venv/
+ENV/
+env/
+
+# Environment variables / secrets
+.env
+
+# Executables / tools
+sbomify.exe
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Archive / backups / local copies
+archive/
+* copy*.py
+* copy*.md
+README copy.md
+README_cht copy.md
+
+# Logs and temp
+*.log
+test_output.json
+temp_test.txt
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.whl
+*.dist-info/
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.tox/
+.cache/
+
+# IDE / editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Optional local files
+coverage.xml
+htmlcov/
+nosetests.xml
+*.sqlite3
+*.db
+
